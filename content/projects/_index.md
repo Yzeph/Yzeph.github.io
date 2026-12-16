@@ -100,6 +100,13 @@ draft: false
 - [查看项目](https://github.com/Yzeph/TuanYuan)
 
 
+### yxt-vps-agent
+
+- 描述：暂无描述
+- 技术栈：Python
+- [查看项目](https://github.com/Yzeph/yxt-vps-agent)
+
+
 ### Yzeph
 
 - 描述：暂无描述
